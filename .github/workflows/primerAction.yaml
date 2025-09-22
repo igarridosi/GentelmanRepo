@@ -1,0 +1,11 @@
+name: miprimerAction
+
+on:
+  push:
+    
+jobs:
+    lamine:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Primera acccion
+              run: echo "Hola Mundo"

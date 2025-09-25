@@ -2,6 +2,8 @@ name: miprimerAction
 
 on:
   push:
+    branches:
+      - main
     
 jobs:
     lamine:
@@ -9,3 +11,8 @@ jobs:
         steps:
             - name: Primera acccion
               run: echo "Hola Mundo"
+    test:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Tercera acccion
+              run: echo "Test de prueba""
